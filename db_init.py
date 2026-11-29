@@ -1,5 +1,6 @@
 import sqlite3
 import hashlib
+import os
 
 DB_NAME = "data/study_planner_v8.db"
 
@@ -9,6 +10,7 @@ def hash_password(password: str) -> str:
 
 
 def init_db():
+    os.makedirs("data", exist_ok=True)
     conn = sqlite3.connect(DB_NAME)
     cursor = conn.cursor()
 
