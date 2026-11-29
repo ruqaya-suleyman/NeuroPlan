@@ -1,5 +1,7 @@
 # 🧠 NeuroPlan — Smart Study Planner
 
+**🌐 Live demo: https://neuroplan-suleyman.streamlit.app/**
+
 A modern AI-powered study planning system designed to help students organize, prioritize, and optimize their learning journey.
 
 Built with a clean dashboard experience and intelligent planning logic, NeuroPlan transforms raw study data into actionable insights.
